@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap');
+
+body {
+    background-color: #F5F2E9;
+    font-family: 'Lora', Georgia, serif;
+    color: #292C28;
+    margin: 0;
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #FDFBF6;
+}
+
+h1 {
+    color: #254735;
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: normal;
+    color: #555555;
+    line-height: 1.5;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.byline {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #254735;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #666666;
+    margin-top: 0;
+    border-bottom: 1px solid #D8D3C5;
+    padding-bottom: 20px;
+}
+
+a {
+    color: #456440;
+}
+
+.hero-image {
+    margin: 0;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+.photo-placeholder {
+    background-color: #E5E4D9;
+    height: 350px;
+    text-align: center;
+    color: #456440;
+}
+
+figcaption, .caption {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #666666;
+}
+
+.map {
+    background-color: white;
+    padding: 15px;
+    margin: 30px 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    .photo-placeholder {
+        height: 220px;
+    }
+
+    .map {
+        padding: 10px;
+    }
+}
